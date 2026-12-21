@@ -1,5 +1,3 @@
-[My Framer SitegreenHept.htm](https://github.com/user-attachments/files/36640233/My.Framer.SitegreenHept.htm)
-<!DOCTYPE html>
 <!-- Made in Framer · framer.com -->
 <!-- Published Dec 21, 2026, 1:29 AM UTC -->
 <html dir="ltr" lang="en-US"><head>
