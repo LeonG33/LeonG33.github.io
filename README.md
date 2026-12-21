@@ -219,4 +219,4 @@
     <!-- End of bodyEnd -->
 
 
-<div id="synofoto-browser-extension-loaded"></div><iframe id="__framer-editorbar" src="My%20Framer%20SitegreenHept_files/edit_y6wk.htm" aria-hidden="true" allow="autoplay" tabindex="-1" class="status_visually_hidden"></iframe></body></html>
+<div id="synofoto-browser-extension-loaded"></div></body></html>
