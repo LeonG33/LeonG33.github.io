@@ -3,7 +3,7 @@
 <html dir="ltr" lang="en-US"><head>
 <meta http-equiv="content-type" content="text/html; charset=UTF-8">
 	<meta charset="utf-8">
-	<meta name="viewport" content="width=1200px">
+	<meta name="viewport" content="width=display-width">
 	<meta name="generator" content="Framer 64a7731">
 	<title>My Framer Site</title>
     <meta property="og:url" content="https://green-heptagon-160162.framer.app/"><meta name="description" content="Made with Framer">
