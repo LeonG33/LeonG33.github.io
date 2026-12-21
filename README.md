@@ -219,4 +219,4 @@
     <!-- End of bodyEnd -->
 
 
-<div id="synofoto-browser-extension-loaded"></div>svg role="presentation" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none"><path d="M1 9.414a1 1 0 0 1 .293-.707l7.469-7.469a1.75 1.75 0 0 1 2.476 0l1.524 1.524a1.75 1.75 0 0 1 0 2.476l-7.469 7.469a1 1 0 0 1-.707.293H2a1 1 0 0 1-1-1zM11.5 6.5l-4-4" fill="transparent" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></button></div><iframe id="__framer-editorbar" src="My%20Framer%20SitegreenHept_files/edit_y6wk.htm" aria-hidden="true" allow="autoplay" tabindex="-1" class="status_visually_hidden"></iframe></body></html>
+<div id="synofoto-browser-extension-loaded"></div><iframe id="__framer-editorbar" src="My%20Framer%20SitegreenHept_files/edit_y6wk.htm" aria-hidden="true" allow="autoplay" tabindex="-1" class="status_visually_hidden"></iframe></body></html>
